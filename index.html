@@ -1,0 +1,1400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Two Souls One Prayer | Christy ❤️ Anu</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+<script>
+tailwind.config={theme:{extend:{fontFamily:{serif:['Playfair Display','serif'],sans:['Inter','sans-serif'],script:['Dancing Script','cursive']},colors:{sanctuary:{50:'#fdf2f8',100:'#fce7f3',200:'#fbcfe8',300:'#f9a8d4',400:'#f472b6',500:'#ec4899',600:'#db2777',700:'#be185d',800:'#9d174d',900:'#831843'},divine:{50:'#fffbeb',100:'#fef3c7',200:'#fde68a',300:'#fcd34d',400:'#fbbf24',500:'#f59e0b',600:'#d97706',700:'#b45309',800:'#92400e',900:'#78350f'},heavenly:{50:'#f5f3ff',100:'#ede9fe',200:'#ddd6fe',300:'#c4b5fd',400:'#a78bfa',500:'#8b5cf6',600:'#7c3aed',700:'#6d28d9',800:'#5b21b6',900:'#4c1d95'}}}}}
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;scrollbar-width:thin;scrollbar-color:#8b5cf6 #0a0a0a}
+::-webkit-scrollbar{width:6px}::-webkit-scrollbar-track{background:#0a0a0a}::-webkit-scrollbar-thumb{background:linear-gradient(to bottom,#8b5cf6,#ec4899);border-radius:3px}
+body{font-family:'Inter',sans-serif;background:#050505;color:#e5e5e5;overflow-x:hidden}
+.font-serif{font-family:'Playfair Display',serif}
+.font-script{font-family:'Dancing Script',cursive}
+
+/* Loading Screen */
+#loader{position:fixed;inset:0;z-index:9999;background:#050505;display:flex;align-items:center;justify-content:center;flex-direction:column;transition:opacity 1s,visibility 1s}
+#loader.hidden{opacity:0;visibility:hidden}
+.loader-cross{width:60px;height:60px;position:relative;animation:pulse-glow 2s ease-in-out infinite}
+.loader-cross::before,.loader-cross::after{content:'';position:absolute;background:linear-gradient(135deg,#fbbf24,#ec4899);border-radius:2px}
+.loader-cross::before{width:8px;height:60px;left:50%;transform:translateX(-50%)}
+.loader-cross::after{width:60px;height:8px;top:50%;transform:translateY(-50%)}
+@keyframes pulse-glow{0%,100%{filter:drop-shadow(0 0 10px rgba(251,191,36,0.5));transform:scale(1)}50%{filter:drop-shadow(0 0 30px rgba(236,72,153,0.8));transform:scale(1.1)}}
+.loader-text{margin-top:30px;font-family:'Dancing Script',cursive;font-size:24px;background:linear-gradient(135deg,#fbbf24,#ec4899,#8b5cf6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:shimmer 2s ease-in-out infinite}
+@keyframes shimmer{0%,100%{opacity:0.5}50%{opacity:1}}
+
+/* Password Gate */
+#password-gate{position:fixed;inset:0;z-index:9998;background:#050505;display:flex;align-items:center;justify-content:center;flex-direction:column;transition:opacity 0.8s,visibility 0.8s}
+#password-gate.hidden{opacity:0;visibility:hidden;pointer-events:none}
+
+/* Particles */
+.particle{position:fixed;pointer-events:none;z-index:1;animation:float-up linear infinite}
+@keyframes float-up{0%{transform:translateY(100vh) rotate(0deg);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(-10vh) rotate(720deg);opacity:0}}
+
+/* Glow Effects */
+.glow-gold{box-shadow:0 0 20px rgba(251,191,36,0.3),0 0 60px rgba(251,191,36,0.1)}
+.glow-pink{box-shadow:0 0 20px rgba(236,72,153,0.3),0 0 60px rgba(236,72,153,0.1)}
+.glow-purple{box-shadow:0 0 20px rgba(139,92,246,0.3),0 0 60px rgba(139,92,246,0.1)}
+.text-glow{text-shadow:0 0 20px rgba(251,191,36,0.5),0 0 40px rgba(236,72,153,0.3)}
+
+/* Glass Card */
+.glass{background:rgba(255,255,255,0.03);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.08);border-radius:16px}
+.glass-strong{background:rgba(255,255,255,0.06);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border:1px solid rgba(255,255,255,0.12);border-radius:16px}
+
+/* Hero */
+.hero-bg{background:radial-gradient(ellipse at 50% 0%,rgba(139,92,246,0.15) 0%,transparent 60%),radial-gradient(ellipse at 80% 50%,rgba(236,72,153,0.1) 0%,transparent 50%),radial-gradient(ellipse at 20% 80%,rgba(251,191,36,0.08) 0%,transparent 50%),#050505}
+
+/* Typewriter */
+.typewriter{overflow:hidden;border-right:3px solid rgba(251,191,36,0.8);white-space:nowrap;animation:typing 3s steps(18) 1s forwards,blink 0.8s step-end infinite}
+@keyframes typing{from{width:0}to{width:100%}}
+@keyframes blink{50%{border-color:transparent}}
+
+/* Candlelight */
+.candlelight{position:relative;overflow:hidden}
+.candlelight::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle,rgba(251,191,36,0.03) 0%,transparent 50%);animation:flicker 4s ease-in-out infinite}
+@keyframes flicker{0%,100%{opacity:0.5;transform:scale(1)}25%{opacity:0.8;transform:scale(1.02)}50%{opacity:0.4;transform:scale(0.98)}75%{opacity:0.9;transform:scale(1.01)}}
+
+/* Light Rays */
+.light-rays{position:absolute;top:0;left:50%;transform:translateX(-50%);width:100%;height:100%;pointer-events:none;overflow:hidden}
+.light-rays::before{content:'';position:absolute;top:-20%;left:30%;width:40%;height:120%;background:linear-gradient(180deg,rgba(251,191,36,0.06) 0%,transparent 70%);filter:blur(60px);animation:ray-move 8s ease-in-out infinite}
+.light-rays::after{content:'';position:absolute;top:-20%;left:50%;width:30%;height:120%;background:linear-gradient(180deg,rgba(236,72,153,0.04) 0%,transparent 60%);filter:blur(80px);animation:ray-move 10s ease-in-out infinite reverse}
+@keyframes ray-move{0%,100%{transform:translateX(-10%) rotate(-2deg)}50%{transform:translateX(10%) rotate(2deg)}}
+
+/* Section Transitions */
+.section-fade{opacity:0;transform:translateY(40px);transition:opacity 0.8s,transform 0.8s}
+.section-fade.visible{opacity:1;transform:translateY(0)}
+
+/* Masonry */
+.masonry{columns:3;column-gap:16px}
+.masonry-item{break-inside:avoid;margin-bottom:16px;border-radius:12px;overflow:hidden;position:relative;cursor:pointer;transition:transform 0.3s}
+.masonry-item:hover{transform:scale(1.02)}
+.masonry-item img{width:100%;display:block;transition:transform 0.5s}
+.masonry-item:hover img{transform:scale(1.05)}
+@media(max-width:768px){.masonry{columns:2;column-gap:8px}.masonry-item{margin-bottom:8px}}
+@media(max-width:480px){.masonry{columns:1}}
+
+/* Lightbox */
+#lightbox{position:fixed;inset:0;z-index:9000;background:rgba(0,0,0,0.95);display:none;align-items:center;justify-content:center;backdrop-filter:blur(10px)}
+#lightbox.active{display:flex}
+#lightbox img{max-width:90vw;max-height:85vh;object-fit:contain;border-radius:8px}
+
+/* Music Player */
+.equalizer-bar{width:3px;background:linear-gradient(to top,#8b5cf6,#ec4899,#fbbf24);border-radius:2px;animation:eq-bounce 0.8s ease-in-out infinite}
+.equalizer-bar:nth-child(1){animation-delay:0s}.equalizer-bar:nth-child(2){animation-delay:0.2s}.equalizer-bar:nth-child(3){animation-delay:0.1s}.equalizer-bar:nth-child(4){animation-delay:0.3s}.equalizer-bar:nth-child(5){animation-delay:0.15s}
+@keyframes eq-bounce{0%,100%{height:4px}50%{height:20px}}
+
+/* Floating Mini Player */
+#mini-player{position:fixed;bottom:20px;right:20px;z-index:8000;transition:all 0.3s}
+#mini-player.minimized{width:60px;height:60px;border-radius:50%}
+
+/* Timeline */
+.timeline-line{position:absolute;left:50%;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,#fbbf24,#ec4899,#8b5cf6);transform:translateX(-50%)}
+@media(max-width:768px){.timeline-line{left:20px}}
+
+/* Sticky Notes */
+.sticky-note{background:linear-gradient(135deg,rgba(251,191,36,0.15),rgba(236,72,153,0.1));border:1px solid rgba(251,191,36,0.2);border-radius:8px;padding:20px;position:relative;transform:rotate(var(--rotate,0deg));transition:transform 0.3s,box-shadow 0.3s}
+.sticky-note:hover{transform:rotate(0deg) scale(1.05);box-shadow:0 10px 30px rgba(251,191,36,0.2)}
+
+/* Page transitions */
+.page{display:none;animation:pageIn 0.6s ease-out}
+.page.active{display:block}
+@keyframes pageIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+
+/* Mouse glow */
+#mouse-glow{position:fixed;width:300px;height:300px;border-radius:50%;pointer-events:none;z-index:2;background:radial-gradient(circle,rgba(139,92,246,0.06) 0%,transparent 70%);transform:translate(-50%,-50%);transition:left 0.1s,top 0.1s}
+
+/* Verse card */
+.verse-card{position:relative;overflow:hidden}
+.verse-card::before{content:'✝';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:200px;opacity:0.03;pointer-events:none}
+
+/* Nav active */
+.nav-link.active{color:#fbbf24 !important}
+.nav-link.active::after{content:'';position:absolute;bottom:-4px;left:0;right:0;height:2px;background:linear-gradient(90deg,#fbbf24,#ec4899);border-radius:1px}
+
+/* Storage card */
+.storage-card{position:relative;overflow:hidden}
+.storage-card::before{content:'';position:absolute;top:-50%;right:-50%;width:100%;height:100%;background:radial-gradient(circle,rgba(139,92,246,0.1) 0%,transparent 70%);animation:cloud-float 6s ease-in-out infinite}
+@keyframes cloud-float{0%,100%{transform:translate(0,0)}50%{transform:translate(-20px,10px)}}
+
+/* Toast */
+.toast{position:fixed;bottom:30px;left:50%;transform:translateX(-50%) translateY(100px);z-index:9999;padding:12px 24px;border-radius:12px;background:rgba(139,92,246,0.9);backdrop-filter:blur(10px);color:white;font-size:14px;transition:transform 0.4s;pointer-events:none}
+.toast.show{transform:translateX(-50%) translateY(0)}
+
+/* Prayer candle */
+.prayer-candle{width:4px;height:40px;background:linear-gradient(to top,#fbbf24,#f59e0b);border-radius:2px;position:relative;margin:0 auto}
+.prayer-candle::before{content:'';position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:10px;height:16px;background:radial-gradient(ellipse,#fbbf24 0%,#f59e0b 40%,transparent 70%);border-radius:50% 50% 30% 30%;animation:candle-flame 2s ease-in-out infinite}
+@keyframes candle-flame{0%,100%{transform:translateX(-50%) scaleY(1) scaleX(1)}25%{transform:translateX(-50%) scaleY(1.1) scaleX(0.9)}50%{transform:translateX(-50%) scaleY(0.95) scaleX(1.05)}75%{transform:translateX(-50%) scaleY(1.05) scaleX(0.95)}}
+</style>
+</head>
+<body>
+
+<!-- Mouse Glow -->
+<div id="mouse-glow"></div>
+
+<!-- Toast -->
+<div id="toast" class="toast"></div>
+
+<!-- Loading Screen -->
+<div id="loader">
+  <div class="loader-cross"></div>
+  <div class="loader-text">Two Souls One Prayer</div>
+  <div class="mt-4 text-xs text-neutral-500 tracking-widest uppercase">Loading your sanctuary...</div>
+</div>
+
+<!-- Password Gate -->
+<div id="password-gate">
+  <div class="absolute inset-0 hero-bg"></div>
+  <div class="light-rays"></div>
+  <div class="relative z-10 text-center px-6 max-w-md">
+    <div class="mb-8">
+      <div class="loader-cross mx-auto" style="animation:pulse-glow 2s ease-in-out infinite"></div>
+    </div>
+    <h1 class="font-script text-4xl md:text-5xl bg-gradient-to-r from-divine-400 via-sanctuary-400 to-heavenly-400 bg-clip-text text-transparent mb-3">Two Souls One Prayer</h1>
+    <p class="text-neutral-400 text-sm mb-8">This sanctuary is private. Enter the password to proceed.</p>
+    <div class="glass-strong p-8">
+      <div class="relative mb-6">
+        <input id="password-input" type="password" placeholder="Enter password" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder-neutral-500 focus:outline-none focus:border-divine-400/50 focus:ring-1 focus:ring-divine-400/30 text-center tracking-widest" onkeydown="if(event.key==='Enter')checkPassword()">
+      </div>
+      <button onclick="checkPassword()" class="w-full py-3 rounded-xl bg-gradient-to-r from-divine-400 via-sanctuary-500 to-heavenly-500 text-white font-medium text-sm hover:opacity-90 transition-all hover:shadow-lg hover:shadow-sanctuary-500/20">
+        <iconify-icon icon="lucide:lock" class="mr-2" style="vertical-align:middle"></iconify-icon>Enter Sanctuary
+      </button>
+      <p id="password-error" class="text-red-400 text-xs mt-3 hidden">Incorrect password. Try again.</p>
+      <p class="text-neutral-600 text-xs mt-4">Hint: The names joined in love</p>
+    </div>
+  </div>
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox" onclick="closeLightbox()">
+  <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white/60 hover:text-white z-10"><iconify-icon icon="lucide:x" width="28"></iconify-icon></button>
+  <button onclick="event.stopPropagation();lightboxNav(-1)" class="absolute left-4 top-1/2 -translate-y-1/2 text-white/60 hover:text-white z-10 glass p-3 rounded-full"><iconify-icon icon="lucide:chevron-left" width="24"></iconify-icon></button>
+  <button onclick="event.stopPropagation();lightboxNav(1)" class="absolute right-4 top-1/2 -translate-y-1/2 text-white/60 hover:text-white z-10 glass p-3 rounded-full"><iconify-icon icon="lucide:chevron-right" width="24"></iconify-icon></button>
+  <img id="lightbox-img" src="" alt="Gallery Image" onclick="event.stopPropagation()">
+  <div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-3">
+    <a id="lightbox-download" href="" download class="glass px-4 py-2 text-xs text-white/80 hover:text-white flex items-center gap-2 no-underline"><iconify-icon icon="lucide:download"></iconify-icon>Download</a>
+    <a id="lightbox-mega" href="https://mega.nz/folder/cJ8FjbyC#ou1KuNTGy1Cvm2HMTDMnnQ" target="_blank" class="glass px-4 py-2 text-xs text-white/80 hover:text-white flex items-center gap-2 no-underline"><iconify-icon icon="lucide:cloud"></iconify-icon>MEGA</a>
+  </div>
+</div>
+
+<!-- Main App -->
+<div id="app" class="hidden">
+
+<!-- Navigation -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-[100] transition-all duration-300" style="background:rgba(5,5,5,0.8);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,0.05)">
+  <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+    <a href="#" onclick="navigateTo('home')" class="flex items-center gap-3 no-underline">
+      <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-divine-400 to-sanctuary-500 flex items-center justify-center text-white text-sm">✝</div>
+      <span class="font-script text-lg bg-gradient-to-r from-divine-400 to-sanctuary-400 bg-clip-text text-transparent hidden sm:inline">Two Souls One Prayer</span>
+    </a>
+    <div class="hidden md:flex items-center gap-1">
+      <a href="#" onclick="navigateTo('home')" class="nav-link relative px-3 py-2 text-xs text-neutral-400 hover:text-white transition-colors no-underline" data-page="home">Home</a>
+      <a href="#" onclick="navigateTo('gallery')" class="nav-link relative px-3 py-2 text-xs text-neutral-400 hover:text-white transition-colors no-underline" data-page="gallery">Gallery</a>
+      <a href="#" onclick="navigateTo('verse')" class="nav-link relative px-3 py-2 text-xs text-neutral-400 hover:text-white transition-colors no-underline" data-page="verse">Verse</a>
+      <a href="#" onclick="navigateTo('devotionals')" class="nav-link relative px-3 py-2 text-xs text-neutral-400 hover:text-white transition-colors no-underline" data-page="devotionals">Devotionals</a>
+      <a href="#" onclick="navigateTo('prayers')" class="nav-link relative px-3 py-2 text-xs text-neutral-400 hover:text-white transition-colors no-underline" data-page="prayers">Prayers</a>
+      <a href="#" onclick="navigateTo('worship')" class="nav-link relative px-3 py-2 text-xs text-neutral-400 hover:text-white transition-colors no-underline" data-page="worship">Worship</a>
+      <a href="#" onclick="navigateTo('timeline')" class="nav-link relative px-3 py-2 text-xs text-neutral-400 hover:text-white transition-colors no-underline" data-page="timeline">Timeline</a>
+      <a href="#" onclick="navigateTo('notes')" class="nav-link relative px-3 py-2 text-xs text-neutral-400 hover:text-white transition-colors no-underline" data-page="notes">Notes</a>
+      <a href="#" onclick="navigateTo('storage')" class="nav-link relative px-3 py-2 text-xs text-neutral-400 hover:text-white transition-colors no-underline" data-page="storage">Storage</a>
+    </div>
+    <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden text-neutral-400 hover:text-white"><iconify-icon icon="lucide:menu" width="24"></iconify-icon></button>
+  </div>
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-1">
+    <a href="#" onclick="navigateTo('home');toggleMobileMenu()" class="block px-3 py-2 text-sm text-neutral-400 hover:text-white no-underline">Home</a>
+    <a href="#" onclick="navigateTo('gallery');toggleMobileMenu()" class="block px-3 py-2 text-sm text-neutral-400 hover:text-white no-underline">Gallery</a>
+    <a href="#" onclick="navigateTo('verse');toggleMobileMenu()" class="block px-3 py-2 text-sm text-neutral-400 hover:text-white no-underline">Verse of the Day</a>
+    <a href="#" onclick="navigateTo('devotionals');toggleMobileMenu()" class="block px-3 py-2 text-sm text-neutral-400 hover:text-white no-underline">Devotionals</a>
+    <a href="#" onclick="navigateTo('prayers');toggleMobileMenu()" class="block px-3 py-2 text-sm text-neutral-400 hover:text-white no-underline">Prayers</a>
+    <a href="#" onclick="navigateTo('worship');toggleMobileMenu()" class="block px-3 py-2 text-sm text-neutral-400 hover:text-white no-underline">Worship</a>
+    <a href="#" onclick="navigateTo('timeline');toggleMobileMenu()" class="block px-3 py-2 text-sm text-neutral-400 hover:text-white no-underline">Timeline</a>
+    <a href="#" onclick="navigateTo('notes');toggleMobileMenu()" class="block px-3 py-2 text-sm text-neutral-400 hover:text-white no-underline">Love Notes</a>
+    <a href="#" onclick="navigateTo('storage');toggleMobileMenu()" class="block px-3 py-2 text-sm text-neutral-400 hover:text-white no-underline">Storage</a>
+  </div>
+</nav>
+
+<!-- ========== HOME PAGE ========== -->
+<div id="page-home" class="page active">
+  <!-- Hero Section -->
+  <section class="relative min-h-screen flex items-center justify-center hero-bg overflow-hidden">
+    <div class="light-rays"></div>
+    <div id="hero-particles" class="absolute inset-0 pointer-events-none overflow-hidden"></div>
+    
+    <!-- Background Slideshow -->
+    <div id="hero-slideshow" class="absolute inset-0 z-0">
+      <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80 z-10"></div>
+    </div>
+    
+    <div class="relative z-20 text-center px-6 max-w-4xl mx-auto">
+      <div class="mb-6 inline-flex items-center gap-2 glass px-4 py-2 rounded-full">
+        <span class="w-2 h-2 bg-divine-400 rounded-full animate-pulse"></span>
+        <span class="text-xs text-neutral-300 tracking-widest uppercase">A Sacred Digital Sanctuary</span>
+      </div>
+      
+      <h1 class="font-serif text-5xl md:text-8xl lg:text-9xl font-medium tracking-tight leading-[1.05] mb-6">
+        <span class="bg-gradient-to-b from-white via-white/90 to-white/50 bg-clip-text text-transparent">Christy</span>
+        <span class="bg-gradient-to-r from-divine-400 via-sanctuary-400 to-heavenly-400 bg-clip-text text-transparent"> ❤️ </span>
+        <span class="bg-gradient-to-b from-white via-white/90 to-white/50 bg-clip-text text-transparent">Anu</span>
+      </h1>
+      
+      <p class="font-script text-2xl md:text-3xl text-divine-400/80 mb-2">Two Souls One Prayer</p>
+      <p class="text-neutral-400 text-sm md:text-base max-w-xl mx-auto mb-10 leading-relaxed">Two hearts. One journey. One prayer. — A peaceful sanctuary of memories, worship, devotionals, prayers, and love.</p>
+      
+      <button onclick="navigateTo('gallery')" class="group inline-flex items-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-divine-400 via-sanctuary-500 to-heavenly-500 text-white font-medium text-sm hover:shadow-lg hover:shadow-sanctuary-500/30 transition-all hover:scale-105">
+        <span>Enter Our World</span>
+        <iconify-icon icon="lucide:arrow-right" class="transition-transform group-hover:translate-x-1"></iconify-icon>
+      </button>
+      
+      <div class="mt-16 flex items-center justify-center gap-8 text-neutral-500">
+        <div class="text-center">
+          <div class="text-2xl font-serif text-white">∞</div>
+          <div class="text-xs mt-1">Memories</div>
+        </div>
+        <div class="w-px h-8 bg-white/10"></div>
+        <div class="text-center">
+          <div class="text-2xl font-serif text-white">✝</div>
+          <div class="text-xs mt-1">Faith</div>
+        </div>
+        <div class="w-px h-8 bg-white/10"></div>
+        <div class="text-center">
+          <div class="text-2xl font-serif text-white">❤️</div>
+          <div class="text-xs mt-1">Love</div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Scroll Indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-2 text-neutral-500 animate-bounce">
+      <span class="text-xs tracking-widest uppercase">Scroll</span>
+      <iconify-icon icon="lucide:chevron-down" width="16"></iconify-icon>
+    </div>
+  </section>
+
+  <!-- Featured Verse -->
+  <section class="relative py-24 px-6 candlelight">
+    <div class="light-rays"></div>
+    <div class="max-w-4xl mx-auto text-center relative z-10">
+      <div class="verse-card glass-strong p-10 md:p-16">
+        <iconify-icon icon="lucide:book-open" class="text-divine-400/40 mb-6" width="40"></iconify-icon>
+        <blockquote class="font-serif text-2xl md:text-4xl text-white/90 leading-relaxed mb-6 italic">
+          "Therefore what God has joined together, let no one separate."
+        </blockquote>
+        <cite class="text-divine-400 font-script text-xl not-italic">— Mark 10:9</cite>
+        <div class="mt-8 flex items-center justify-center gap-4">
+          <button onclick="bookmarkVerse('Mark 10:9')" class="glass px-4 py-2 text-xs text-neutral-400 hover:text-divine-400 transition-colors flex items-center gap-2">
+            <iconify-icon icon="lucide:bookmark"></iconify-icon>Bookmark
+          </button>
+          <button onclick="shareVerse()" class="glass px-4 py-2 text-xs text-neutral-400 hover:text-divine-400 transition-colors flex items-center gap-2">
+            <iconify-icon icon="lucide:share-2"></iconify-icon>Share
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Navigation Cards -->
+  <section class="py-24 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <p class="text-xs font-medium tracking-[0.2em] uppercase text-divine-400 mb-3">Explore Your Sanctuary</p>
+        <h2 class="font-serif text-3xl md:text-5xl text-white tracking-tight">Sacred Spaces</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <button onclick="navigateTo('gallery')" class="glass p-6 text-left hover:border-divine-400/20 transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-sanctuary-500/20 to-sanctuary-500/5 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+            <iconify-icon icon="lucide:image" class="text-sanctuary-400" width="24"></iconify-icon>
+          </div>
+          <h3 class="font-serif text-lg text-white mb-2">Photo Gallery</h3>
+          <p class="text-neutral-500 text-sm leading-relaxed">Our precious memories captured in time</p>
+        </button>
+        <button onclick="navigateTo('verse')" class="glass p-6 text-left hover:border-divine-400/20 transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-divine-500/20 to-divine-500/5 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+            <iconify-icon icon="lucide:book-open" class="text-divine-400" width="24"></iconify-icon>
+          </div>
+          <h3 class="font-serif text-lg text-white mb-2">Daily Verse</h3>
+          <p class="text-neutral-500 text-sm leading-relaxed">God's word to guide our path daily</p>
+        </button>
+        <button onclick="navigateTo('worship')" class="glass p-6 text-left hover:border-heavenly-400/20 transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-heavenly-500/20 to-heavenly-500/5 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+            <iconify-icon icon="lucide:music" class="text-heavenly-400" width="24"></iconify-icon>
+          </div>
+          <h3 class="font-serif text-lg text-white mb-2">Worship</h3>
+          <p class="text-neutral-500 text-sm leading-relaxed">Praise & worship to fill our hearts</p>
+        </button>
+        <button onclick="navigateTo('prayers')" class="glass p-6 text-left hover:border-sanctuary-400/20 transition-all group">
+          <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-divine-400/20 to-sanctuary-400/5 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
+            <iconify-icon icon="lucide:flame" class="text-divine-300" width="24"></iconify-icon>
+          </div>
+          <h3 class="font-serif text-lg text-white mb-2">Prayers</h3>
+          <p class="text-neutral-500 text-sm leading-relaxed">Seeking God's presence together</p>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Christian Quotes Ticker -->
+  <section class="py-12 border-y border-white/5 overflow-hidden">
+    <div class="flex gap-12 animate-[scroll_30s_linear_infinite] whitespace-nowrap">
+      <span class="font-script text-xl text-divine-400/60">"Pray together. Stay together."</span>
+      <span class="text-divine-400/30">✝</span>
+      <span class="font-script text-xl text-sanctuary-400/60">"God writes the best love stories."</span>
+      <span class="text-sanctuary-400/30">❤️</span>
+      <span class="font-script text-xl text-heavenly-400/60">"Faith makes love stronger."</span>
+      <span class="text-heavenly-400/30">✝</span>
+      <span class="font-script text-xl text-divine-400/60">"Love grows best where faith lives."</span>
+      <span class="text-divine-400/30">❤️</span>
+      <span class="font-script text-xl text-sanctuary-400/60">"A relationship centered on God is stronger than any storm."</span>
+      <span class="text-sanctuary-400/30">✝</span>
+      <span class="font-script text-xl text-heavenly-400/60">"Worship changes the atmosphere."</span>
+      <span class="text-heavenly-400/30">❤️</span>
+      <span class="font-script text-xl text-divine-400/60">"Every song becomes a prayer."</span>
+      <span class="text-divine-400/30">✝</span>
+      <span class="font-script text-xl text-sanctuary-400/60">"Faith sings even in silence."</span>
+      <span class="text-sanctuary-400/30">❤️</span>
+      <span class="font-script text-xl text-divine-400/60">"Pray together. Stay together."</span>
+      <span class="text-divine-400/30">✝</span>
+      <span class="font-script text-xl text-sanctuary-400/60">"God writes the best love stories."</span>
+      <span class="text-sanctuary-400/30">❤️</span>
+      <span class="font-script text-xl text-heavenly-400/60">"Faith makes love stronger."</span>
+      <span class="text-heavenly-400/30">✝</span>
+    </div>
+    <style>@keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}</style>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 px-6 border-t border-white/5">
+    <div class="max-w-6xl mx-auto text-center">
+      <div class="font-script text-2xl bg-gradient-to-r from-divine-400 via-sanctuary-400 to-heavenly-400 bg-clip-text text-transparent mb-3">Two Souls One Prayer</div>
+      <p class="text-neutral-600 text-sm">Built with faith, worship, memories, and love for Christy ❤️ Anu.</p>
+      <p class="text-neutral-700 text-xs mt-4">✝ Soli Deo Gloria ✝</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ========== GALLERY PAGE ========== -->
+<div id="page-gallery" class="page">
+  <section class="pt-24 pb-12 px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="text-xs font-medium tracking-[0.2em] uppercase text-divine-400 mb-3">Our Memories</p>
+        <h2 class="font-serif text-3xl md:text-5xl text-white tracking-tight mb-4">Photo Gallery</h2>
+        <p class="text-neutral-500 text-sm max-w-lg mx-auto">Every photo tells a story of God's grace and our love.</p>
+      </div>
+      <div class="flex items-center justify-center gap-3 mb-8 flex-wrap">
+        <button onclick="filterGallery('all')" class="gallery-filter active glass px-4 py-2 text-xs text-neutral-300 hover:text-white transition-colors" data-filter="all">All</button>
+        <button onclick="filterGallery('couple')" class="gallery-filter glass px-4 py-2 text-xs text-neutral-300 hover:text-white transition-colors" data-filter="couple">Couple</button>
+        <button onclick="filterGallery('moments')" class="gallery-filter glass px-4 py-2 text-xs text-neutral-300 hover:text-white transition-colors" data-filter="moments">Moments</button>
+        <button onclick="filterGallery('blessings')" class="gallery-filter glass px-4 py-2 text-xs text-neutral-300 hover:text-white transition-colors" data-filter="blessings">Blessings</button>
+      </div>
+      <div id="gallery-grid" class="masonry"></div>
+      <div class="text-center mt-8">
+        <a href="https://mega.nz/folder/cJ8FjbyC#ou1KuNTGy1Cvm2HMTDMnnQ" target="_blank" class="inline-flex items-center gap-2 glass px-6 py-3 text-sm text-divine-400 hover:text-white transition-colors no-underline">
+          <iconify-icon icon="lucide:cloud"></iconify-icon>Open Full Gallery on MEGA
+        </a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== VERSE PAGE ========== -->
+<div id="page-verse" class="page">
+  <section class="pt-24 pb-12 px-6 candlelight">
+    <div class="light-rays"></div>
+    <div class="max-w-4xl mx-auto relative z-10">
+      <div class="text-center mb-12">
+        <p class="text-xs font-medium tracking-[0.2em] uppercase text-divine-400 mb-3">Daily Bread</p>
+        <h2 class="font-serif text-3xl md:text-5xl text-white tracking-tight mb-4">Verse of the Day</h2>
+      </div>
+      <div id="daily-verse-card" class="verse-card glass-strong p-10 md:p-16 text-center mb-8">
+        <div class="prayer-candle mb-8"></div>
+        <p id="verse-text" class="font-serif text-2xl md:text-4xl text-white/90 leading-relaxed mb-6 italic"></p>
+        <p id="verse-ref" class="text-divine-400 font-script text-xl"></p>
+        <div class="mt-8 flex items-center justify-center gap-4">
+          <button onclick="bookmarkVerse(document.getElementById('verse-ref').textContent)" class="glass px-4 py-2 text-xs text-neutral-400 hover:text-divine-400 transition-colors flex items-center gap-2">
+            <iconify-icon icon="lucide:bookmark"></iconify-icon>Bookmark
+          </button>
+          <button onclick="prevVerse()" class="glass px-4 py-2 text-xs text-neutral-400 hover:text-divine-400 transition-colors flex items-center gap-2">
+            <iconify-icon icon="lucide:chevron-left"></iconify-icon>Previous
+          </button>
+          <button onclick="nextVerse()" class="glass px-4 py-2 text-xs text-neutral-400 hover:text-divine-400 transition-colors flex items-center gap-2">
+            Next<iconify-icon icon="lucide:chevron-right" class="ml-1"></iconify-icon>
+          </button>
+        </div>
+      </div>
+      <!-- Reflection Card -->
+      <div class="glass p-8 mb-8">
+        <h3 class="font-serif text-lg text-white mb-4 flex items-center gap-3"><iconify-icon icon="lucide:heart" class="text-sanctuary-400"></iconify-icon>Daily Reflection</h3>
+        <p id="verse-reflection" class="text-neutral-400 text-sm leading-relaxed"></p>
+      </div>
+      <!-- Bookmarked Verses -->
+      <div class="glass p-8">
+        <h3 class="font-serif text-lg text-white mb-4 flex items-center gap-3"><iconify-icon icon="lucide:bookmark" class="text-divine-400"></iconify-icon>Bookmarked Verses</h3>
+        <div id="bookmarked-verses" class="space-y-3">
+          <p class="text-neutral-600 text-sm italic">No bookmarked verses yet.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== DEVOTIONALS PAGE ========== -->
+<div id="page-devotionals" class="page">
+  <section class="pt-24 pb-12 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="text-xs font-medium tracking-[0.2em] uppercase text-divine-400 mb-3">Spiritual Growth</p>
+        <h2 class="font-serif text-3xl md:text-5xl text-white tracking-tight mb-4">Devotionals</h2>
+        <p class="text-neutral-500 text-sm max-w-lg mx-auto">Grow in faith and love through daily devotionals.</p>
+      </div>
+      <!-- Search & Filter -->
+      <div class="flex flex-col md:flex-row gap-4 mb-8">
+        <div class="relative flex-1">
+          <iconify-icon icon="lucide:search" class="absolute left-4 top-1/2 -translate-y-1/2 text-neutral-500" width="16"></iconify-icon>
+          <input id="devotional-search" type="text" placeholder="Search devotionals..." class="w-full bg-white/5 border border-white/10 rounded-xl pl-10 pr-4 py-3 text-sm text-white placeholder-neutral-500 focus:outline-none focus:border-divine-400/50" oninput="filterDevotionals()">
+        </div>
+        <div class="flex gap-2 flex-wrap">
+          <button onclick="filterDevotionalCategory('all')" class="dev-filter active glass px-3 py-2 text-xs text-neutral-300 hover:text-white" data-cat="all">All</button>
+          <button onclick="filterDevotionalCategory('love')" class="dev-filter glass px-3 py-2 text-xs text-neutral-300 hover:text-white" data-cat="love">Love</button>
+          <button onclick="filterDevotionalCategory('faith')" class="dev-filter glass px-3 py-2 text-xs text-neutral-300 hover:text-white" data-cat="faith">Faith</button>
+          <button onclick="filterDevotionalCategory('healing')" class="dev-filter glass px-3 py-2 text-xs text-neutral-300 hover:text-white" data-cat="healing">Healing</button>
+          <button onclick="filterDevotionalCategory('peace')" class="dev-filter glass px-3 py-2 text-xs text-neutral-300 hover:text-white" data-cat="peace">Peace</button>
+          <button onclick="filterDevotionalCategory('gratitude')" class="dev-filter glass px-3 py-2 text-xs text-neutral-300 hover:text-white" data-cat="gratitude">Gratitude</button>
+          <button onclick="filterDevotionalCategory('relationship')" class="dev-filter glass px-3 py-2 text-xs text-neutral-300 hover:text-white" data-cat="relationship">Relationship</button>
+          <button onclick="filterDevotionalCategory('prayer')" class="dev-filter glass px-3 py-2 text-xs text-neutral-300 hover:text-white" data-cat="prayer">Prayer</button>
+        </div>
+      </div>
+      <div id="devotionals-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      <div class="text-center mt-8">
+        <a href="https://mega.nz/folder/FUtl2Bjb#rrvbBPazWCYJ0EjlFwIBpg" target="_blank" class="inline-flex items-center gap-2 glass px-6 py-3 text-sm text-divine-400 hover:text-white transition-colors no-underline">
+          <iconify-icon icon="lucide:cloud"></iconify-icon>Open Devotional Notes on MEGA
+        </a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== PRAYERS PAGE ========== -->
+<div id="page-prayers" class="page">
+  <section class="pt-24 pb-12 px-6 candlelight">
+    <div class="light-rays"></div>
+    <div class="max-w-4xl mx-auto relative z-10">
+      <div class="text-center mb-12">
+        <p class="text-xs font-medium tracking-[0.2em] uppercase text-divine-400 mb-3">Seek God Together</p>
+        <h2 class="font-serif text-3xl md:text-5xl text-white tracking-tight mb-4">Prayers</h2>
+        <p class="text-neutral-500 text-sm max-w-lg mx-auto">"For where two or three gather in my name, there am I with them." — Matthew 18:20</p>
+      </div>
+      <div id="prayers-list" class="space-y-6"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== WORSHIP PAGE ========== -->
+<div id="page-worship" class="page">
+  <section class="pt-24 pb-12 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="text-xs font-medium tracking-[0.2em] uppercase text-divine-400 mb-3">Praise & Worship</p>
+        <h2 class="font-serif text-3xl md:text-5xl text-white tracking-tight mb-4">Worship & Peace</h2>
+        <p class="text-neutral-500 text-sm max-w-lg mx-auto">"Worship changes the atmosphere. Every song becomes a prayer."</p>
+      </div>
+      <!-- Categories -->
+      <div class="flex gap-3 mb-8 flex-wrap justify-center">
+        <button onclick="filterMusic('all')" class="music-filter active glass px-4 py-2 text-xs text-neutral-300 hover:text-white" data-cat="all">All Songs</button>
+        <button onclick="filterMusic('morning')" class="music-filter glass px-4 py-2 text-xs text-neutral-300 hover:text-white" data-cat="morning">Morning Worship</button>
+        <button onclick="filterMusic('healing')" class="music-filter glass px-4 py-2 text-xs text-neutral-300 hover:text-white" data-cat="healing">Healing</button>
+        <button onclick="filterMusic('prayer')" class="music-filter glass px-4 py-2 text-xs text-neutral-300 hover:text-white" data-cat="prayer">Prayer Songs</button>
+        <button onclick="filterMusic('night')" class="music-filter glass px-4 py-2 text-xs text-neutral-300 hover:text-white" data-cat="night">Night Devotional</button>
+        <button onclick="filterMusic('couple')" class="music-filter glass px-4 py-2 text-xs text-neutral-300 hover:text-white" data-cat="couple">Couple Worship</button>
+      </div>
+      <div id="worship-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8"></div>
+      <!-- Now Playing -->
+      <div id="now-playing" class="glass-strong p-6 hidden">
+        <div class="flex items-center gap-4 mb-4">
+          <div class="flex items-end gap-1 h-6">
+            <div class="equalizer-bar"></div>
+            <div class="equalizer-bar"></div>
+            <div class="equalizer-bar"></div>
+            <div class="equalizer-bar"></div>
+            <div class="equalizer-bar"></div>
+          </div>
+          <div>
+            <p class="text-xs text-divine-400 uppercase tracking-widest">Now Playing</p>
+            <p id="now-playing-title" class="text-white text-sm font-medium"></p>
+          </div>
+        </div>
+        <div id="now-playing-embed" class="aspect-video rounded-xl overflow-hidden"></div>
+      </div>
+      <div class="text-center mt-8">
+        <a href="https://mega.nz/folder/lUcjyRoA#EtCfMfAlUe8OQWbgVu45OA" target="_blank" class="inline-flex items-center gap-2 glass px-6 py-3 text-sm text-divine-400 hover:text-white transition-colors no-underline">
+          <iconify-icon icon="lucide:cloud"></iconify-icon>Open Music Collection on MEGA
+        </a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== TIMELINE PAGE ========== -->
+<div id="page-timeline" class="page">
+  <section class="pt-24 pb-12 px-6">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-16">
+        <p class="text-xs font-medium tracking-[0.2em] uppercase text-divine-400 mb-3">Our Journey</p>
+        <h2 class="font-serif text-3xl md:text-5xl text-white tracking-tight mb-4">Relationship Timeline</h2>
+        <p class="text-neutral-500 text-sm max-w-lg mx-auto">Every milestone, every blessing, every step of our spiritual journey together.</p>
+      </div>
+      <div class="relative" id="timeline-container">
+        <div class="timeline-line"></div>
+        <div id="timeline-items" class="space-y-12"></div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== LOVE NOTES PAGE ========== -->
+<div id="page-notes" class="page">
+  <section class="pt-24 pb-12 px-6">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="text-xs font-medium tracking-[0.2em] uppercase text-sanctuary-400 mb-3">From the Heart</p>
+        <h2 class="font-serif text-3xl md:text-5xl text-white tracking-tight mb-4">Love Notes</h2>
+        <p class="text-neutral-500 text-sm max-w-lg mx-auto">Words of love, prayers, and promises.</p>
+      </div>
+      <!-- Add Note -->
+      <div class="glass-strong p-6 mb-8">
+        <h3 class="font-serif text-lg text-white mb-4">Write a Note</h3>
+        <input id="note-title" type="text" placeholder="Note title..." class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder-neutral-500 focus:outline-none focus:border-divine-400/50 mb-3">
+        <textarea id="note-content" placeholder="Write your love note, prayer, or promise..." rows="3" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder-neutral-500 focus:outline-none focus:border-divine-400/50 mb-3 resize-none"></textarea>
+        <select id="note-type" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-divine-400/50 mb-4">
+          <option value="love">❤️ Love Note</option>
+          <option value="prayer">✝️ Prayer Note</option>
+          <option value="promise">💍 Promise</option>
+          <option value="gratitude">🙏 Gratitude</option>
+        </select>
+        <button onclick="addNote()" class="px-6 py-3 rounded-xl bg-gradient-to-r from-divine-400 via-sanctuary-500 to-heavenly-500 text-white font-medium text-sm hover:opacity-90 transition-all">
+          <iconify-icon icon="lucide:plus" class="mr-2" style="vertical-align:middle"></iconify-icon>Add Note
+        </button>
+      </div>
+      <div id="notes-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ========== STORAGE PAGE ========== -->
+<div id="page-storage" class="page">
+  <section class="pt-24 pb-12 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <p class="text-xs font-medium tracking-[0.2em] uppercase text-divine-400 mb-3">Cloud Sanctuary</p>
+        <h2 class="font-serif text-3xl md:text-5xl text-white tracking-tight mb-4">MEGA Storage</h2>
+        <p class="text-neutral-500 text-sm max-w-lg mx-auto">All our memories, music, devotionals, and videos stored securely in MEGA cloud.</p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+        <!-- Photos Storage -->
+        <div class="storage-card glass-strong p-8 hover:border-sanctuary-400/20 transition-all">
+          <div class="flex items-start justify-between mb-6">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-sanctuary-500/20 to-sanctuary-500/5 flex items-center justify-center mb-4">
+                <iconify-icon icon="lucide:image" class="text-sanctuary-400" width="28"></iconify-icon>
+              </div>
+              <h3 class="font-serif text-xl text-white">Photo Gallery</h3>
+              <p class="text-neutral-500 text-sm mt-1">Couple photos & memories</p>
+            </div>
+            <div class="flex items-end gap-1 h-6">
+              <div class="equalizer-bar" style="animation-delay:0s"></div>
+              <div class="equalizer-bar" style="animation-delay:0.2s"></div>
+              <div class="equalizer-bar" style="animation-delay:0.1s"></div>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <a href="https://mega.nz/folder/cJ8FjbyC#ou1KuNTGy1Cvm2HMTDMnnQ" target="_blank" class="flex-1 py-3 rounded-xl bg-sanctuary-500/10 border border-sanctuary-500/20 text-sanctuary-400 text-sm text-center hover:bg-sanctuary-500/20 transition-colors no-underline flex items-center justify-center gap-2">
+              <iconify-icon icon="lucide:folder-open"></iconify-icon>Open Folder
+            </a>
+            <a href="https://mega.nz/folder/cJ8FjbyC#ou1KuNTGy1Cvm2HMTDMnnQ" target="_blank" class="flex-1 py-3 rounded-xl bg-white/5 border border-white/10 text-neutral-300 text-sm text-center hover:bg-white/10 transition-colors no-underline flex items-center justify-center gap-2">
+              <iconify-icon icon="lucide:upload"></iconify-icon>Upload
+            </a>
+          </div>
+        </div>
+        <!-- Videos Storage -->
+        <div class="storage-card glass-strong p-8 hover:border-heavenly-400/20 transition-all">
+          <div class="flex items-start justify-between mb-6">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-heavenly-500/20 to-heavenly-500/5 flex items-center justify-center mb-4">
+                <iconify-icon icon="lucide:video" class="text-heavenly-400" width="28"></iconify-icon>
+              </div>
+              <h3 class="font-serif text-xl text-white">Video Memories</h3>
+              <p class="text-neutral-500 text-sm mt-1">Couple videos & moments</p>
+            </div>
+            <div class="flex items-end gap-1 h-6">
+              <div class="equalizer-bar" style="animation-delay:0.15s"></div>
+              <div class="equalizer-bar" style="animation-delay:0.05s"></div>
+              <div class="equalizer-bar" style="animation-delay:0.25s"></div>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <a href="https://mega.nz/folder/ZFNSiDrJ#K-rsHOzIuYFMx3xjZGn6rg" target="_blank" class="flex-1 py-3 rounded-xl bg-heavenly-500/10 border border-heavenly-500/20 text-heavenly-400 text-sm text-center hover:bg-heavenly-500/20 transition-colors no-underline flex items-center justify-center gap-2">
+              <iconify-icon icon="lucide:folder-open"></iconify-icon>Open Folder
+            </a>
+            <a href="https://mega.nz/folder/ZFNSiDrJ#K-rsHOzIuYFMx3xjZGn6rg" target="_blank" class="flex-1 py-3 rounded-xl bg-white/5 border border-white/10 text-neutral-300 text-sm text-center hover:bg-white/10 transition-colors no-underline flex items-center justify-center gap-2">
+              <iconify-icon icon="lucide:upload"></iconify-icon>Upload
+            </a>
+          </div>
+        </div>
+        <!-- Devotionals Storage -->
+        <div class="storage-card glass-strong p-8 hover:border-divine-400/20 transition-all">
+          <div class="flex items-start justify-between mb-6">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-divine-500/20 to-divine-500/5 flex items-center justify-center mb-4">
+                <iconify-icon icon="lucide:book-open" class="text-divine-400" width="28"></iconify-icon>
+              </div>
+              <h3 class="font-serif text-xl text-white">Devotional Notes</h3>
+              <p class="text-neutral-500 text-sm mt-1">Spiritual reflections & journals</p>
+            </div>
+            <div class="flex items-end gap-1 h-6">
+              <div class="equalizer-bar" style="animation-delay:0.1s"></div>
+              <div class="equalizer-bar" style="animation-delay:0.3s"></div>
+              <div class="equalizer-bar" style="animation-delay:0.2s"></div>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <a href="https://mega.nz/folder/FUtl2Bjb#rrvbBPazWCYJ0EjlFwIBpg" target="_blank" class="flex-1 py-3 rounded-xl bg-divine-500/10 border border-divine-500/20 text-divine-400 text-sm text-center hover:bg-divine-500/20 transition-colors no-underline flex items-center justify-center gap-2">
+              <iconify-icon icon="lucide:folder-open"></iconify-icon>Open Folder
+            </a>
+            <a href="https://mega.nz/folder/FUtl2Bjb#rrvbBPazWCYJ0EjlFwIBpg" target="_blank" class="flex-1 py-3 rounded-xl bg-white/5 border border-white/10 text-neutral-300 text-sm text-center hover:bg-white/10 transition-colors no-underline flex items-center justify-center gap-2">
+              <iconify-icon icon="lucide:upload"></iconify-icon>Upload
+            </a>
+          </div>
+        </div>
+        <!-- Music Storage -->
+        <div class="storage-card glass-strong p-8 hover:border-heavenly-300/20 transition-all">
+          <div class="flex items-start justify-between mb-6">
+            <div>
+              <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-heavenly-400/20 to-sanctuary-400/5 flex items-center justify-center mb-4">
+                <iconify-icon icon="lucide:music" class="text-heavenly-300" width="28"></iconify-icon>
+              </div>
+              <h3 class="font-serif text-xl text-white">Music Collection</h3>
+              <p class="text-neutral-500 text-sm mt-1">Worship songs & instrumentals</p>
+            </div>
+            <div class="flex items-end gap-1 h-6">
+              <div class="equalizer-bar" style="animation-delay:0.05s"></div>
+              <div class="equalizer-bar" style="animation-delay:0.15s"></div>
+              <div class="equalizer-bar" style="animation-delay:0.25s"></div>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <a href="https://mega.nz/folder/lUcjyRoA#EtCfMfAlUe8OQWbgVu45OA" target="_blank" class="flex-1 py-3 rounded-xl bg-heavenly-400/10 border border-heavenly-400/20 text-heavenly-300 text-sm text-center hover:bg-heavenly-400/20 transition-colors no-underline flex items-center justify-center gap-2">
+              <iconify-icon icon="lucide:folder-open"></iconify-icon>Open Folder
+            </a>
+            <a href="https://mega.nz/folder/lUcjyRoA#EtCfMfAlUe8OQWbgVu45OA" target="_blank" class="flex-1 py-3 rounded-xl bg-white/5 border border-white/10 text-neutral-300 text-sm text-center hover:bg-white/10 transition-colors no-underline flex items-center justify-center gap-2">
+              <iconify-icon icon="lucide:upload"></iconify-icon>Upload
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- Cloud Sync Status -->
+      <div class="glass p-6">
+        <h3 class="font-serif text-lg text-white mb-4 flex items-center gap-3">
+          <iconify-icon icon="lucide:cloud" class="text-heavenly-400"></iconify-icon>Cloud Sync Status
+        </h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div class="text-center p-4 bg-white/5 rounded-xl">
+            <div class="text-2xl font-serif text-white">50+</div>
+            <div class="text-xs text-neutral-500 mt-1">Photos</div>
+            <div class="w-full h-1 bg-white/5 rounded mt-2"><div class="h-full bg-gradient-to-r from-sanctuary-400 to-sanctuary-600 rounded" style="width:85%"></div></div>
+          </div>
+          <div class="text-center p-4 bg-white/5 rounded-xl">
+            <div class="text-2xl font-serif text-white">17</div>
+            <div class="text-xs text-neutral-500 mt-1">Worship Songs</div>
+            <div class="w-full h-1 bg-white/5 rounded mt-2"><div class="h-full bg-gradient-to-r from-heavenly-400 to-heavenly-600 rounded" style="width:70%"></div></div>
+          </div>
+          <div class="text-center p-4 bg-white/5 rounded-xl">
+            <div class="text-2xl font-serif text-white">8</div>
+            <div class="text-xs text-neutral-500 mt-1">Devotionals</div>
+            <div class="w-full h-1 bg-white/5 rounded mt-2"><div class="h-full bg-gradient-to-r from-divine-400 to-divine-600 rounded" style="width:60%"></div></div>
+          </div>
+          <div class="text-center p-4 bg-white/5 rounded-xl">
+            <div class="text-2xl font-serif text-white">6</div>
+            <div class="text-xs text-neutral-500 mt-1">Prayers</div>
+            <div class="w-full h-1 bg-white/5 rounded mt-2"><div class="h-full bg-gradient-to-r from-sanctuary-400 to-divine-400 rounded" style="width:50%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+</div><!-- End #app -->
+
+<script>
+// ===== DATA =====
+const IMAGES = [
+  {url:'https://i.imgur.com/EAfdRwH.jpeg',cat:'couple'},
+  {url:'https://i.imgur.com/dEwBrg4.jpeg',cat:'moments'},
+  {url:'https://i.imgur.com/2N2WCEH.jpeg',cat:'blessings'},
+  {url:'https://i.imgur.com/xjDLGKR.png',cat:'couple'},
+  {url:'https://i.imgur.com/jpvNUbN.png',cat:'moments'},
+  {url:'https://i.imgur.com/xQC929T.png',cat:'blessings'},
+  {url:'https://i.imgur.com/1vHBrWE.png',cat:'couple'},
+  {url:'https://i.imgur.com/2pIdv73.jpeg',cat:'moments'},
+  {url:'https://i.imgur.com/mkXXmzd.png',cat:'blessings'},
+  {url:'https://i.imgur.com/TcI10K4.png',cat:'couple'},
+  {url:'https://i.imgur.com/ywEBMPp.png',cat:'moments'},
+  {url:'https://i.imgur.com/S6sKiFX.png',cat:'blessings'},
+  {url:'https://i.imgur.com/PIopYbK.png',cat:'couple'},
+  {url:'https://i.imgur.com/KPOt39M.jpeg',cat:'moments'},
+  {url:'https://i.imgur.com/NsjNsKc.png',cat:'blessings'},
+  {url:'https://i.imgur.com/lCNWRSc.jpeg',cat:'couple'},
+  {url:'https://i.imgur.com/6IV3Gnk.jpeg',cat:'moments'},
+  {url:'https://i.imgur.com/w61AaFz.jpeg',cat:'blessings'},
+  {url:'https://i.imgur.com/4Gr9c7y.jpeg',cat:'couple'},
+  {url:'https://i.imgur.com/odJwoAF.jpeg',cat:'moments'},
+  {url:'https://i.imgur.com/yy6YRvu.jpeg',cat:'blessings'},
+  {url:'https://i.imgur.com/rCw8nLd.jpeg',cat:'couple'},
+  {url:'https://i.imgur.com/haFyVaU.jpeg',cat:'moments'},
+  {url:'https://i.imgur.com/NSC1xbZ.png',cat:'blessings'},
+  {url:'https://i.imgur.com/3iXZc0E.jpeg',cat:'couple'},
+  {url:'https://i.imgur.com/SP5Jlkl.png',cat:'moments'},
+  {url:'https://i.imgur.com/qTjbr66.jpeg',cat:'blessings'},
+  {url:'https://i.imgur.com/pgvFFQt.jpeg',cat:'couple'},
+  {url:'https://i.imgur.com/JJJfAmO.jpeg',cat:'moments'},
+  {url:'https://i.imgur.com/LqLuVXb.jpeg',cat:'blessings'},
+  {url:'https://i.imgur.com/FTm5uBD.jpeg',cat:'couple'},
+  {url:'https://i.imgur.com/fFbhaw7.jpeg',cat:'moments'},
+  {url:'https://i.imgur.com/q1iFsxm.jpeg',cat:'blessings'},
+  {url:'https://i.imgur.com/QlwZVp0.jpeg',cat:'couple'},
+  {url:'https://i.imgur.com/vqbpjnS.jpeg',cat:'moments'},
+  {url:'https://i.imgur.com/5zdhA2x.jpeg',cat:'blessings'},
+  {url:'https://i.imgur.com/99RcclG.jpeg',cat:'couple'},
+  {url:'https://i.imgur.com/F4VDVKW.jpeg',cat:'moments'},
+  {url:'https://i.imgur.com/BHnPQse.png',cat:'blessings'},
+  {url:'https://i.imgur.com/bcquLeI.jpeg',cat:'couple'},
+  {url:'https://i.imgur.com/I0w4Hfo.jpeg',cat:'moments'},
+  {url:'https://i.imgur.com/ksYYt8D.png',cat:'blessings'},
+  {url:'https://i.imgur.com/QYwngmJ.jpeg',cat:'couple'},
+  {url:'https://i.imgur.com/iXyD61R.jpeg',cat:'moments'},
+  {url:'https://i.imgur.com/IQm6rug.jpeg',cat:'blessings'},
+  {url:'https://i.imgur.com/QJkv5o6.jpeg',cat:'couple'},
+  {url:'https://i.imgur.com/jvxN0dF.jpeg',cat:'moments'},
+  {url:'https://i.imgur.com/t0vTiY7.jpeg',cat:'blessings'}
+];
+
+const VERSES = [
+  {text:"Therefore what God has joined together, let no one separate.",ref:"Mark 10:9",reflection:"This verse reminds us that our union is divine. What God has brought together is sacred and unbreakable. In moments of challenge, remember that His hand brought you together and His love will sustain you."},
+  {text:"For I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you, plans to give you hope and a future.",ref:"Jeremiah 29:11",reflection:"God has beautiful plans for Christy and Anu. Every step of your journey is guided by His loving hand. Trust in His timing and His purpose for your relationship."},
+  {text:"God is within her, she will not fall; God will help her at break of day.",ref:"Psalm 46:5",reflection:"With God at the center of your relationship, you stand unshakable. His strength becomes your foundation, His love becomes your anchor."},
+  {text:"And we know that in all things God works for the good of those who love him, who have been called according to his purpose.",ref:"Romans 8:28",reflection:"Every experience—joy and challenge alike—is woven together for your good. God is writing a beautiful story through your love."},
+  {text:"Trust in the Lord with all your heart and lean not on your own understanding; in all your ways submit to him, and he will make your paths straight.",ref:"Proverbs 3:5-6",reflection:"When the path ahead seems unclear, lean on God together. He will guide your steps as a couple and light the way forward."},
+  {text:"So do not fear, for I am with you; do not be dismayed, for I am your God. I will strengthen you and help you; I will uphold you with my righteous right hand.",ref:"Isaiah 41:10",reflection:"Fear has no place in a love guarded by God. He is your protector, your strength, and your ever-present help."},
+  {text:"I can do all this through him who gives me strength.",ref:"Philippians 4:13",reflection:"Together, with Christ's strength, there is nothing you cannot face. Your love is powered by His grace."},
+  {text:"Love is patient, love is kind. It does not envy, it does not boast, it is not proud. It does not dishonor others, it is not self-seeking, it is not easily angered, it keeps no record of wrongs. Love does not delight in evil but rejoices with the truth. It always protects, always trusts, always hopes, always perseveres.",ref:"1 Corinthians 13:4-7",reflection:"This is the blueprint for your love. Let patience, kindness, and truth be the foundation of every interaction. Love that protects and perseveres reflects God's heart."},
+  {text:"Be strong and courageous. Do not be afraid; do not be discouraged, for the Lord your God will be with you wherever you go.",ref:"Joshua 1:9",reflection:"Wherever life takes you as a couple, God goes before you. Be courageous in love, bold in faith, and confident in His presence."},
+  {text:"Commit to the Lord whatever you do, and he will establish your plans.",ref:"Proverbs 16:3",reflection:"Dedicate your relationship, your dreams, and your future to God. When He is at the center, everything else falls into place."},
+  {text:"The Lord bless you and keep you; the Lord make his face shine on you and be gracious to you; the Lord turn his face toward you and give you peace.",ref:"Numbers 6:24-26",reflection:"May this blessing rest upon Christy and Anu every day. May His face shine upon your love and His peace fill your home."},
+  {text:"Above all, love each other deeply, because love covers over a multitude of sins.",ref:"1 Peter 4:8",reflection:"Deep love is healing love. When you love deeply as Christ loves, grace flows freely between you, covering every imperfection."},
+  {text:"Two are better than one, because they have a good return for their labor: If either of them falls down, one can help the other up.",ref:"Ecclesiastes 4:9-10",reflection:"God designed us for companionship. You are each other's strength, support, and help. Together, you are unstoppable."},
+  {text:"Delight yourself in the Lord, and he will give you the desires of your heart.",ref:"Psalm 37:4",reflection:"When you delight in God together, He aligns your hearts with His will. Your deepest desires become reflections of His love."},
+  {text:"Be completely humble and gentle; be patient, bearing with one another in love.",ref:"Ephesians 4:2",reflection:"Humility and patience are the quiet strengths of a lasting love. Bear with each other gently, always choosing love over pride."},
+  {text:"Let all that you do be done in love.",ref:"1 Corinthians 16:14",reflection:"Make love the default response in every situation. When every action is filtered through love, your relationship becomes a testimony of God's grace."},
+  {text:"The Lord your God is in your midst, a mighty one who will save; he will rejoice over you with gladness; he will quiet you by his love; he will exult over you with loud singing.",ref:"Zephaniah 3:17",reflection:"God rejoices over your love! He sings over you both. Let this truth fill your hearts with overwhelming peace and joy."},
+  {text:"Place me like a seal over your heart, like a seal on your arm; for love is as strong as death, its jealousy unyielding as the grave. It burns like blazing fire, like a mighty flame.",ref:"Song of Solomon 8:6",reflection:"Your love is a powerful, unquenchable flame. Guard it, nurture it, and let it burn bright as a testament to God's passionate love for you."},
+  {text:"But those who hope in the Lord will renew their strength. They will soar on wings like eagles; they will run and not grow weary, they will walk and not be faint.",ref:"Isaiah 40:31",reflection:"When weariness comes, hope in God together. He will renew your strength and lift you both on eagle's wings."},
+  {text:"And now these three remain: faith, hope and love. But the greatest of these is love.",ref:"1 Corinthians 13:13",reflection:"Faith, hope, and love — the three pillars of your relationship. Let love be the greatest, the one that holds everything together."},
+  {text:"He gives strength to the weary and increases the power of the weak.",ref:"Isaiah 40:29",reflection:"In moments of weakness, God provides strength. Lean on Him together and find power in your shared faith."},
+  {text:"Come to me, all you who are weary and burdened, and I will give you rest.",ref:"Matthew 11:28",reflection:"When the world feels heavy, come to Jesus together. He offers rest for your souls and peace that surpasses understanding."},
+  {text:"The Lord is my shepherd, I lack nothing.",ref:"Psalm 23:1",reflection:"With God as your shepherd, you have everything you need. He leads, provides, and protects your love."},
+  {text:"Be still, and know that I am God.",ref:"Psalm 46:10",reflection:"In the noise of life, find stillness together. In quiet moments with God, you'll find clarity, peace, and renewed love."},
+  {text:"I have told you these things, so that in me you may have peace. In this world you will have trouble. But take heart! I have overcome the world.",ref:"John 16:33",reflection:"Trouble will come, but so will peace. Jesus has overcome everything. Stand firm in His victory together."},
+  {text:"But seek first his kingdom and his righteousness, and all these things will be given to you as well.",ref:"Matthew 6:33",reflection:"When you seek God's kingdom first — together — everything else falls into place. Make Him the center and watch your love flourish."},
+  {text:"The Lord is close to the brokenhearted and saves those who are crushed in spirit.",ref:"Psalm 34:18",reflection:"In your lowest moments, God is closest. He holds you both when hearts break and spirits falter."},
+  {text:"May the God of hope fill you with all joy and peace as you trust in him, so that you may overflow with hope by the power of the Holy Spirit.",ref:"Romans 15:13",reflection:"May hope overflow in your relationship. Trust God together and be filled with supernatural joy and peace."},
+  {text:"Cast all your anxiety on him because he cares for you.",ref:"1 Peter 5:7",reflection:"Don't carry burdens alone — give them to God together. He cares for you both deeply and personally."},
+  {text:"For where two or three gather in my name, there am I with them.",ref:"Matthew 18:20",reflection:"When you pray together, Jesus is right there with you. Your shared prayer time is sacred ground."},
+  {text:"Rejoice always, pray continually, give thanks in all circumstances; for this is God's will for you in Christ Jesus.",ref:"1 Thessalonians 5:16-18",reflection:"Make rejoicing, praying, and thanking God a daily rhythm of your relationship. This is His will for you both."}
+];
+
+const DEVOTIONALS = [
+  {id:1,title:"Love That Never Fails",date:"2025-01-15",verse:"1 Corinthians 13:4-7",reflection:"Today we reflect on the nature of true love — patient, kind, and enduring. God's love working through us transforms our relationship into something sacred and unbreakable.",prayer:"Lord, teach us to love as You love. Make our patience deeper, our kindness gentler, and our commitment stronger. Let Your love flow through us to each other. Amen.",mood:"❤️",category:"love"},
+  {id:2,title:"Walking by Faith Together",date:"2025-01-20",verse:"2 Corinthians 5:7",reflection:"Faith isn't just personal — it's the shared foundation of our journey. When we walk by faith together, we see God's hand in every moment of our relationship.",prayer:"Father, help us trust You even when we can't see the full path ahead. Strengthen our faith as a couple and guide our steps together. Amen.",mood:"✝️",category:"faith"},
+  {id:3,title:"Healing in His Wings",date:"2025-02-01",verse:"Malachi 4:2",reflection:"God promises healing for the broken places. Whether it's past hurts or present struggles, His healing touch restores us — individually and as a couple.",prayer:"Jesus, bring Your healing to every broken place in our hearts. Restore what has been damaged and make us whole in You. Amen.",mood:"🕊️",category:"healing"},
+  {id:4,title:"Peace That Surpasses Understanding",date:"2025-02-10",verse:"Philippians 4:7",reflection:"In a world full of anxiety and chaos, God offers a peace that doesn't make human sense. When we pray together, this peace guards our hearts and minds.",prayer:"Lord, fill our home with Your supernatural peace. When anxiety comes, help us turn to You together and find rest. Amen.",mood:"☮️",category:"peace"},
+  {id:5,title:"Gratitude for Every Moment",date:"2025-02-14",verse:"1 Thessalonians 5:18",reflection:"Every moment together is a gift from God. When we choose gratitude, we see His blessings everywhere — in the big milestones and the quiet daily moments.",prayer:"God, open our eyes to see Your blessings in every moment. Give us grateful hearts that never take each other for granted. Amen.",mood:"🙏",category:"gratitude"},
+  {id:6,title:"Growing Together in Christ",date:"2025-02-20",verse:"Ephesians 4:15-16",reflection:"A relationship that grows in Christ is one that matures in love, truth, and grace. We're not just growing older together — we're growing deeper in faith.",prayer:"Father, help us grow together in love and truth. Make our relationship a living testimony of Your transforming grace. Amen.",mood:"🌱",category:"relationship"},
+  {id:7,title:"The Power of Couple Prayer",date:"2025-03-01",verse:"Matthew 18:20",reflection:"When we pray together, we invite God's presence into the center of our relationship. Couple prayer creates an unbreakable spiritual bond.",prayer:"Lord, draw us closer to each other as we draw closer to You. Make our prayer time sacred and powerful. Amen.",mood:"🕯️",category:"prayer"},
+  {id:8,title:"God's Plan for Us",date:"2025-03-10",verse:"Jeremiah 29:11",reflection:"God has a specific, beautiful plan for our relationship. Even when the path seems uncertain, we can trust that His plans are for our good.",prayer:"God, we surrender our plans to You. Guide our future and help us trust in Your perfect timing and purpose. Amen.",mood:"⭐",category:"faith"}
+];
+
+const PRAYERS = [
+  {title:"Morning Prayer",icon:"🌅",type:"morning",text:"Dear Heavenly Father, as we awaken to this new day, we thank You for the gift of life and love. Fill our hearts with Your peace and our mouths with Your praise. Guide our steps today, that everything we do may glorify You. Help us love each other with patience and kindness, reflecting Your Son's love in our relationship. Protect our hearts and minds, and let Your light shine through us. In Jesus' name, Amen."},
+  {title:"Night Prayer",icon:"🌙",type:"night",text:"Gracious Lord, as the day comes to a close, we lay our burdens at Your feet. Thank You for walking with us through every moment — the joys and the challenges. Forgive us for where we fell short today, and renew our spirits for tomorrow. Watch over us as we sleep, and let Your angels guard our home. May we rest in the knowledge of Your unchanging love. In Jesus' name, Amen."},
+  {title:"Couple Prayer",icon:"❤️",type:"couple",text:"Lord Jesus, You who blessed the wedding at Cana, bless our relationship today. Bind our hearts together with cords that cannot be broken. Help us to always put You at the center of our love. Give us grace to forgive, strength to be patient, and wisdom to communicate with love. Let our relationship be a testament to Your faithfulness. May we grow closer to each other as we grow closer to You. In Your precious name, Amen."},
+  {title:"Prayer for Protection",icon:"🛡️",type:"protection",text:"Almighty God, our refuge and fortress, we come before You asking for Your divine protection over our relationship. Shield us from the enemy's attacks, from temptation, and from anything that would divide us. Place Your hedge of protection around our hearts, our minds, and our home. Let no weapon formed against our love prosper. Cover us with Your feathers, and under Your wings let us trust. In the mighty name of Jesus, Amen."},
+  {title:"Prayer for Peace",icon:"🕊️",type:"peace",text:"Prince of Peace, we invite Your calming presence into our hearts and our relationship. When anxiety rises, speak Your peace over us. When conflicts come, be our mediator and our guide. Help us to be peacemakers in our home, extending grace and understanding to each other. Let Your peace, which surpasses all understanding, guard our hearts and minds in Christ Jesus. Amen."},
+  {title:"Prayer for Difficult Times",icon:"🕯️",type:"difficult",text:"Everlasting Father, in this difficult season, we cling to Your promises. You said You would never leave us nor forsake us, and we hold onto that truth. Give us the strength to endure, the faith to trust, and the hope to press on. Help us carry each other's burdens and point each other to You when the road is dark. We believe that You are working all things for our good, even when we cannot see it. In Jesus' name, Amen."}
+];
+
+const SONGS = [
+  {id:'J5VOpf8CwV8',title:"What a Beautiful Name",artist:"Hillsong Worship",cat:"morning"},
+  {id:'lCRm_9Yl5mU',title:"Good Good Father",artist:"Chris Tomlin",cat:"morning"},
+  {id:'tnh8kaEpzws',title:"10,000 Reasons",artist:"Matt Redman",cat:"morning"},
+  {id:'iJCV_2H9xD0',title:"Oceans",artist:"Hillsong United",cat:"prayer"},
+  {id:'0VZLhi-Vur8',title:"Reckless Love",artist:"Cory Asbury",cat:"healing"},
+  {id:'3f0vWfDamoM',title:"Way Maker",artist:"Sinach",cat:"prayer"},
+  {id:'bbdvFwr2sMs',title:"Great Are You Lord",artist:"All Sons & Daughters",cat:"night"},
+  {id:'_WuG46hwrNw',title:"Holy Spirit",artist:"Francesca Battistelli",cat:"prayer"},
+  {id:'5e7TiNT5OIQ',title:"Who You Say I Am",artist:"Hillsong Worship",cat:"healing"},
+  {id:'hobR-AqWUgI',title:"Build My Life",artist:"Passion",cat:"couple"},
+  {id:'4tzBTcCfBOA',title:"Cornerstone",artist:"Hillsong Worship",cat:"night"},
+  {id:'rn9-UNer6MQ',title:"How Great Thou Art",artist:"Carrie Underwood",cat:"morning"},
+  {id:'UjJm86-pSpo',title:"In Christ Alone",artist:"Getty Music",cat:"couple"},
+  {id:'lKw6uqtGFfo',title:"Blessings",artist:"Laura Story",cat:"healing"},
+  {id:'03G52K9X2hQ',title:"Praise You In This Storm",artist:"Casting Crowns",cat:"healing"},
+  {id:'3_5gbXEhIhQ',title:"Still",artist:"Hillsong United",cat:"night"},
+  {id:'8NWLUB9ewIc',title:"I Can Only Imagine",artist:"MercyMe",cat:"couple"}
+];
+
+const TIMELINE = [
+  {date:"God's Plan",title:"Before We Met",desc:"God was already writing our love story, preparing our hearts for each other before we even knew.",icon:"✝️",color:"divine"},
+  {date:"The First Hello",title:"When Our Paths Crossed",desc:"The moment our eyes met, something shifted in the universe. God's plan began to unfold.",icon:"💫",color:"sanctuary"},
+  {date:"Growing Closer",title:"Discovering Each Other",desc:"Every conversation revealed more of God's handiwork in bringing us together.",icon:"❤️",color:"heavenly"},
+  {date:"The First Prayer Together",title:"Seeking God as One",desc:"When we first prayed together, our spiritual bond was sealed. Two souls, one prayer.",icon:"🙏",color:"divine"},
+  {date:"Falling in Love",title:"God's Gift of Love",desc:"Falling in love felt like coming home. Every moment together confirmed God's perfect timing.",icon:"🌹",color:"sanctuary"},
+  {date:"Making Promises",title:"Commitment Before God",desc:"We promised to love, honor, and cherish each other with God as our witness and foundation.",icon:"💍",color:"heavenly"},
+  {date:"Walking by Faith",title:"Our Spiritual Journey",desc:"Through every season — mountaintop and valley — we walk by faith, not by sight.",icon:"🕊️",color:"divine"},
+  {date:"Today & Forever",title:"Our Story Continues",desc:"With God at the center, our love story is still being written. The best is yet to come.",icon:"✨",color:"sanctuary"}
+];
+
+const DEFAULT_NOTES = [
+  {id:1,title:"My Prayer for Us",content:"Lord, keep us close to Your heart. Let our love grow deeper with each passing day. Protect our bond and guide our steps. In Jesus' name.",type:"prayer",date:"2025-01-10"},
+  {id:2,title:"Why I Love You",content:"You are God's greatest gift to me. Your love reflects His grace, your smile reflects His joy, and your faith inspires mine every day.",type:"love",date:"2025-02-14"},
+  {id:3,title:"Our Promise",content:"We promise to always pray together, to seek God first, and to love each other the way Christ loves His church — unconditionally.",type:"promise",date:"2025-03-01"},
+  {id:4,title:"Thank You, God",content:"Thank You for bringing us together. Thank You for every laugh, every prayer, every moment. We are grateful beyond words.",type:"gratitude",date:"2025-03-15"}
+];
+
+// ===== STATE =====
+let currentPage = 'home';
+let currentVerseIndex = 0;
+let currentLightboxIndex = 0;
+let galleryFilter = 'all';
+let devotionalFilter = 'all';
+let musicFilter = 'all';
+let bookmarkedVerses = JSON.parse(localStorage.getItem('tsop_bookmarks') || '[]');
+let notes = JSON.parse(localStorage.getItem('tsop_notes') || 'null') || DEFAULT_NOTES;
+
+// ===== INIT =====
+window.addEventListener('load', () => {
+  setTimeout(() => {
+    document.getElementById('loader').classList.add('hidden');
+    const entered = sessionStorage.getItem('tsop_entered');
+    if (entered) {
+      document.getElementById('password-gate').classList.add('hidden');
+      document.getElementById('app').classList.remove('hidden');
+      initApp();
+    }
+  }, 2000);
+});
+
+function checkPassword() {
+  const input = document.getElementById('password-input').value.toLowerCase().replace(/\s/g,'');
+  if (input === 'christyanu' || input === 'christy&anu' || input === 'christyandannu' || input === 'christy.anu') {
+    sessionStorage.setItem('tsop_entered','true');
+    document.getElementById('password-gate').classList.add('hidden');
+    document.getElementById('app').classList.remove('hidden');
+    initApp();
+  } else {
+    document.getElementById('password-error').classList.remove('hidden');
+    document.getElementById('password-input').classList.add('border-red-500/50');
+    setTimeout(() => {
+      document.getElementById('password-error').classList.add('hidden');
+      document.getElementById('password-input').classList.remove('border-red-500/50');
+    }, 3000);
+  }
+}
+
+function initApp() {
+  initParticles();
+  initHeroSlideshow();
+  initDailyVerse();
+  initGallery();
+  initDevotionals();
+  initPrayers();
+  initWorship();
+  initTimeline();
+  initNotes();
+  initMouseGlow();
+  initScrollAnimations();
+}
+
+// ===== NAVIGATION =====
+function navigateTo(page) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page-' + page).classList.add('active');
+  document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+  document.querySelector(`.nav-link[data-page="${page}"]`)?.classList.add('active');
+  currentPage = page;
+  window.scrollTo({top: 0, behavior: 'smooth'});
+  if (page === 'verse') initDailyVerse();
+}
+
+function toggleMobileMenu() {
+  document.getElementById('mobile-menu').classList.toggle('hidden');
+}
+
+// ===== PARTICLES =====
+function initParticles() {
+  const container = document.getElementById('hero-particles');
+  if (!container) return;
+  for (let i = 0; i < 30; i++) {
+    createParticle(container);
+  }
+}
+
+function createParticle(container) {
+  const p = document.createElement('div');
+  p.className = 'particle';
+  const isHeart = Math.random() > 0.6;
+  p.innerHTML = isHeart ? '❤️' : '✦';
+  p.style.cssText = `
+    left:${Math.random()*100}%;
+    font-size:${Math.random()*12+6}px;
+    opacity:${Math.random()*0.4+0.1};
+    animation-duration:${Math.random()*15+10}s;
+    animation-delay:${Math.random()*10}s;
+    color:${isHeart ? '#ec4899' : '#fbbf24'};
+  `;
+  container.appendChild(p);
+}
+
+// ===== HERO SLIDESHOW =====
+function initHeroSlideshow() {
+  const container = document.getElementById('hero-slideshow');
+  const slideImages = IMAGES.slice(0, 8);
+  let currentSlide = 0;
+  
+  slideImages.forEach((img, i) => {
+    const div = document.createElement('div');
+    div.className = 'absolute inset-0 transition-opacity duration-[2000ms]';
+    div.style.opacity = i === 0 ? '1' : '0';
+    div.style.backgroundImage = `url(${img.url})`;
+    div.style.backgroundSize = 'cover';
+    div.style.backgroundPosition = 'center';
+    container.insertBefore(div, container.firstChild);
+  });
+  
+  setInterval(() => {
+    const slides = container.querySelectorAll('div:not(.absolute.inset-0.bg-gradient)');
+    const allSlides = container.querySelectorAll('div');
+    const bgSlides = [];
+    allSlides.forEach(s => {
+      if (s.style.backgroundImage) bgSlides.push(s);
+    });
+    bgSlides[currentSlide].style.opacity = '0';
+    currentSlide = (currentSlide + 1) % bgSlides.length;
+    bgSlides[currentSlide].style.opacity = '1';
+  }, 5000);
+}
+
+// ===== DAILY VERSE =====
+function initDailyVerse() {
+  const dayOfYear = Math.floor((Date.now() - new Date(new Date().getFullYear(), 0, 0)) / 86400000);
+  currentVerseIndex = dayOfYear % VERSES.length;
+  displayVerse();
+}
+
+function displayVerse() {
+  const verse = VERSES[currentVerseIndex];
+  const textEl = document.getElementById('verse-text');
+  const refEl = document.getElementById('verse-ref');
+  const reflEl = document.getElementById('verse-reflection');
+  if (textEl) textEl.textContent = `"${verse.text}"`;
+  if (refEl) refEl.textContent = `— ${verse.ref}`;
+  if (reflEl) reflEl.textContent = verse.reflection;
+}
+
+function nextVerse() {
+  currentVerseIndex = (currentVerseIndex + 1) % VERSES.length;
+  displayVerse();
+}
+
+function prevVerse() {
+  currentVerseIndex = (currentVerseIndex - 1 + VERSES.length) % VERSES.length;
+  displayVerse();
+}
+
+function bookmarkVerse(ref) {
+  if (!bookmarkedVerses.includes(ref)) {
+    bookmarkedVerses.push(ref);
+    localStorage.setItem('tsop_bookmarks', JSON.stringify(bookmarkedVerses));
+    renderBookmarks();
+    showToast('Verse bookmarked! ✝️');
+  } else {
+    showToast('Already bookmarked ❤️');
+  }
+}
+
+function renderBookmarks() {
+  const container = document.getElementById('bookmarked-verses');
+  if (!container) return;
+  if (bookmarkedVerses.length === 0) {
+    container.innerHTML = '<p class="text-neutral-600 text-sm italic">No bookmarked verses yet.</p>';
+    return;
+  }
+  container.innerHTML = bookmarkedVerses.map((ref, i) => `
+    <div class="flex items-center justify-between p-3 bg-white/5 rounded-lg">
+      <span class="font-script text-divine-400">${ref}</span>
+      <button onclick="removeBookmark(${i})" class="text-neutral-500 hover:text-red-400 text-xs"><iconify-icon icon="lucide:x" width="14"></iconify-icon></button>
+    </div>
+  `).join('');
+}
+
+function removeBookmark(i) {
+  bookmarkedVerses.splice(i, 1);
+  localStorage.setItem('tsop_bookmarks', JSON.stringify(bookmarkedVerses));
+  renderBookmarks();
+}
+
+function shareVerse() {
+  const verse = VERSES[currentVerseIndex];
+  if (navigator.share) {
+    navigator.share({text: `"${verse.text}" — ${verse.ref}`});
+  } else {
+    navigator.clipboard?.writeText(`"${verse.text}" — ${verse.ref}`);
+    showToast('Verse copied to clipboard! 📋');
+  }
+}
+
+// ===== GALLERY =====
+function initGallery() {
+  renderGallery();
+}
+
+function renderGallery() {
+  const grid = document.getElementById('gallery-grid');
+  if (!grid) return;
+  const filtered = galleryFilter === 'all' ? IMAGES : IMAGES.filter(img => img.cat === galleryFilter);
+  grid.innerHTML = filtered.map((img, i) => `
+    <div class="masonry-item" onclick="openLightbox(${IMAGES.indexOf(img)})">
+      <img src="${img.url}" alt="Memory ${i+1}" loading="lazy" class="w-full">
+      <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 hover:opacity-100 transition-opacity flex items-end p-4">
+        <div class="flex gap-2">
+          <a href="${img.url}" download onclick="event.stopPropagation()" class="glass px-3 py-1 text-xs text-white/80 hover:text-white no-underline flex items-center gap-1"><iconify-icon icon="lucide:download" width="12"></iconify-icon></a>
+          <a href="https://mega.nz/folder/cJ8FjbyC#ou1KuNTGy1Cvm2HMTDMnnQ" target="_blank" onclick="event.stopPropagation()" class="glass px-3 py-1 text-xs text-white/80 hover:text-white no-underline flex items-center gap-1"><iconify-icon icon="lucide:cloud" width="12"></iconify-icon></a>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+function filterGallery(filter) {
+  galleryFilter = filter;
+  document.querySelectorAll('.gallery-filter').forEach(b => {
+    b.classList.toggle('active', b.dataset.filter === filter);
+    if (b.dataset.filter === filter) {
+      b.style.borderColor = 'rgba(251,191,36,0.3)';
+      b.style.color = '#fbbf24';
+    } else {
+      b.style.borderColor = '';
+      b.style.color = '';
+    }
+  });
+  renderGallery();
+}
+
+function openLightbox(index) {
+  currentLightboxIndex = index;
+  const lb = document.getElementById('lightbox');
+  const img = document.getElementById('lightbox-img');
+  img.src = IMAGES[index].url;
+  document.getElementById('lightbox-download').href = IMAGES[index].url;
+  lb.classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox() {
+  document.getElementById('lightbox').classList.remove('active');
+  document.body.style.overflow = '';
+}
+
+function lightboxNav(dir) {
+  currentLightboxIndex = (currentLightboxIndex + dir + IMAGES.length) % IMAGES.length;
+  document.getElementById('lightbox-img').src = IMAGES[currentLightboxIndex].url;
+  document.getElementById('lightbox-download').href = IMAGES[currentLightboxIndex].url;
+}
+
+document.addEventListener('keydown', e => {
+  if (!document.getElementById('lightbox').classList.contains('active')) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowLeft') lightboxNav(-1);
+  if (e.key === 'ArrowRight') lightboxNav(1);
+});
+
+// ===== DEVOTIONALS =====
+function initDevotionals() {
+  renderDevotionals();
+}
+
+function renderDevotionals() {
+  const grid = document.getElementById('devotionals-grid');
+  if (!grid) return;
+  const search = (document.getElementById('devotional-search')?.value || '').toLowerCase();
+  let filtered = devotionalFilter === 'all' ? DEVOTIONALS : DEVOTIONALS.filter(d => d.category === devotionalFilter);
+  if (search) filtered = filtered.filter(d => d.title.toLowerCase().includes(search) || d.verse.toLowerCase().includes(search) || d.reflection.toLowerCase().includes(search));
+  
+  grid.innerHTML = filtered.map(d => `
+    <div class="glass p-6 hover:border-divine-400/20 transition-all cursor-pointer" onclick="openDevotional(${d.id})">
+      <div class="flex items-center justify-between mb-4">
+        <span class="text-2xl">${d.mood}</span>
+        <span class="text-xs text-neutral-500">${d.date}</span>
+      </div>
+      <h3 class="font-serif text-lg text-white mb-2">${d.title}</h3>
+      <p class="text-divine-400/80 text-sm font-serif italic mb-3">"${d.verse}"</p>
+      <p class="text-neutral-500 text-sm leading-relaxed line-clamp-3">${d.reflection}</p>
+      <div class="mt-4 flex items-center justify-between">
+        <span class="text-xs text-heavenly-400/60 uppercase tracking-wider">${d.category}</span>
+        <iconify-icon icon="lucide:arrow-right" class="text-neutral-600" width="14"></iconify-icon>
+      </div>
+    </div>
+  `).join('');
+}
+
+function openDevotional(id) {
+  const d = DEVOTIONALS.find(x => x.id === id);
+  if (!d) return;
+  const modal = document.createElement('div');
+  modal.className = 'fixed inset-0 z-[9500] flex items-center justify-center p-6';
+  modal.style.background = 'rgba(0,0,0,0.9)';
+  modal.style.backdropFilter = 'blur(10px)';
+  modal.onclick = e => { if (e.target === modal) modal.remove(); document.body.style.overflow=''; };
+  document.body.style.overflow = 'hidden';
+  modal.innerHTML = `
+    <div class="glass-strong p-8 max-w-lg w-full max-h-[80vh] overflow-y-auto" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between mb-6">
+        <span class="text-3xl">${d.mood}</span>
+        <button onclick="this.closest('.fixed').remove();document.body.style.overflow=''" class="text-neutral-500 hover:text-white"><iconify-icon icon="lucide:x" width="20"></iconify-icon></button>
+      </div>
+      <h2 class="font-serif text-2xl text-white mb-2">${d.title}</h2>
+      <p class="text-neutral-500 text-sm mb-4">${d.date}</p>
+      <div class="p-4 bg-divine-400/5 rounded-xl border border-divine-400/10 mb-6">
+        <p class="font-serif text-divine-400 italic">"${d.verse}"</p>
+      </div>
+      <div class="mb-6">
+        <h4 class="text-xs uppercase tracking-widest text-neutral-400 mb-2">Reflection</h4>
+        <p class="text-neutral-300 text-sm leading-relaxed">${d.reflection}</p>
+      </div>
+      <div class="mb-6">
+        <h4 class="text-xs uppercase tracking-widest text-neutral-400 mb-2">Prayer</h4>
+        <p class="text-neutral-300 text-sm leading-relaxed italic">${d.prayer}</p>
+      </div>
+      <span class="inline-block text-xs text-heavenly-400/60 uppercase tracking-wider">${d.category}</span>
+    </div>
+  `;
+  document.body.appendChild(modal);
+}
+
+function filterDevotionalCategory(cat) {
+  devotionalFilter = cat;
+  document.querySelectorAll('.dev-filter').forEach(b => {
+    b.classList.toggle('active', b.dataset.cat === cat);
+    if (b.dataset.cat === cat) { b.style.borderColor='rgba(251,191,36,0.3)'; b.style.color='#fbbf24'; }
+    else { b.style.borderColor=''; b.style.color=''; }
+  });
+  renderDevotionals();
+}
+
+function filterDevotionals() {
+  renderDevotionals();
+}
+
+// ===== PRAYERS =====
+function initPrayers() {
+  const container = document.getElementById('prayers-list');
+  if (!container) return;
+  container.innerHTML = PRAYERS.map(p => `
+    <div class="glass-strong p-8 hover:border-divine-400/20 transition-all">
+      <div class="flex items-center gap-4 mb-6">
+        <span class="text-3xl">${p.icon}</span>
+        <div>
+          <h3 class="font-serif text-xl text-white">${p.title}</h3>
+          <span class="text-xs text-neutral-500 uppercase tracking-wider">${p.type} prayer</span>
+        </div>
+      </div>
+      <div class="prayer-candle mb-6"></div>
+      <p class="text-neutral-300 text-sm leading-relaxed">${p.text}</p>
+    </div>
+  `).join('');
+}
+
+// ===== WORSHIP =====
+function initWorship() {
+  renderWorship();
+}
+
+function renderWorship() {
+  const grid = document.getElementById('worship-grid');
+  if (!grid) return;
+  const filtered = musicFilter === 'all' ? SONGS : SONGS.filter(s => s.cat === musicFilter);
+  grid.innerHTML = filtered.map(s => `
+    <div class="glass p-4 hover:border-heavenly-400/20 transition-all cursor-pointer group" onclick="playSong('${s.id}','${s.title.replace(/'/g,"\\'")}')">
+      <div class="aspect-video rounded-xl overflow-hidden mb-4 bg-white/5 relative">
+        <img src="https://img.youtube.com/vi/${s.id}/mqdefault.jpg" alt="${s.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+        <div class="absolute inset-0 flex items-center justify-center bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity">
+          <div class="w-12 h-12 rounded-full bg-white/20 backdrop-blur flex items-center justify-center">
+            <iconify-icon icon="lucide:play" class="text-white" width="20"></iconify-icon>
+          </div>
+        </div>
+      </div>
+      <h4 class="text-white text-sm font-medium mb-1 truncate">${s.title}</h4>
+      <p class="text-neutral-500 text-xs">${s.artist}</p>
+      <span class="inline-block mt-2 text-xs text-heavenly-400/60 uppercase tracking-wider">${s.cat}</span>
+    </div>
+  `).join('');
+}
+
+function playSong(id, title) {
+  const np = document.getElementById('now-playing');
+  const embed = document.getElementById('now-playing-embed');
+  const titleEl = document.getElementById('now-playing-title');
+  np.classList.remove('hidden');
+  embed.innerHTML = `<iframe width="100%" height="100%" src="https://www.youtube.com/embed/${id}?autoplay=1&rel=0" frameborder="0" allow="autoplay;encrypted-media" allowfullscreen class="rounded-xl"></iframe>`;
+  titleEl.textContent = title;
+  np.scrollIntoView({behavior:'smooth',block:'center'});
+}
+
+function filterMusic(cat) {
+  musicFilter = cat;
+  document.querySelectorAll('.music-filter').forEach(b => {
+    b.classList.toggle('active', b.dataset.cat === cat);
+    if (b.dataset.cat === cat) { b.style.borderColor='rgba(251,191,36,0.3)'; b.style.color='#fbbf24'; }
+    else { b.style.borderColor=''; b.style.color=''; }
+  });
+  renderWorship();
+}
+
+// ===== TIMELINE =====
+function initTimeline() {
+  const container = document.getElementById('timeline-items');
+  if (!container) return;
+  const colorMap = {divine:'from-divine-400 to-divine-600',sanctuary:'from-sanctuary-400 to-sanctuary-600',heavenly:'from-heavenly-400 to-heavenly-600'};
+  const borderMap = {divine:'border-divine-400/30',sanctuary:'border-sanctuary-400/30',heavenly:'border-heavenly-400/30'};
+  const bgMap = {divine:'bg-divine-400',sanctuary:'bg-sanctuary-400',heavenly:'bg-heavenly-400'};
+  container.innerHTML = TIMELINE.map((t, i) => `
+    <div class="relative flex items-start ${i%2===0?'md:flex-row':'md:flex-row-reverse'} gap-8" style="animation-delay:${i*0.1}s">
+      <div class="hidden md:block flex-1 ${i%2===0?'text-right':'text-left'}">
+        <div class="glass p-6 inline-block ${borderMap[t.color]} hover:scale-[1.02] transition-transform">
+          <span class="text-xs text-neutral-500 uppercase tracking-wider">${t.date}</span>
+          <h3 class="font-serif text-lg text-white mt-2 mb-2">${t.title}</h3>
+          <p class="text-neutral-400 text-sm leading-relaxed">${t.desc}</p>
+        </div>
+      </div>
+      <div class="absolute left-1/2 -translate-x-1/2 md:relative md:left-auto md:translate-x-0 w-10 h-10 rounded-full bg-gradient-to-br ${colorMap[t.color]} flex items-center justify-center text-white z-10 shrink-0">
+        ${t.icon}
+      </div>
+      <div class="hidden md:block flex-1"></div>
+      <div class="md:hidden pl-12">
+        <div class="glass p-6 ${borderMap[t.color]}">
+          <span class="text-xs text-neutral-500 uppercase tracking-wider">${t.date}</span>
+          <h3 class="font-serif text-lg text-white mt-2 mb-2">${t.title}</h3>
+          <p class="text-neutral-400 text-sm leading-relaxed">${t.desc}</p>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+// ===== LOVE NOTES =====
+function initNotes() {
+  renderNotes();
+}
+
+function renderNotes() {
+  const grid = document.getElementById('notes-grid');
+  if (!grid) return;
+  const typeIcons = {love:'❤️',prayer:'✝️',promise:'💍',gratitude:'🙏'};
+  const rotations = [-2, 1, -1, 2, -1.5, 0.5, -0.5, 1.5];
+  grid.innerHTML = notes.map((n, i) => `
+    <div class="sticky-note" style="--rotate:${rotations[i%rotations.length]}deg">
+      <div class="flex items-center justify-between mb-3">
+        <span class="text-xl">${typeIcons[n.type]||'📝'}</span>
+        <div class="flex items-center gap-2">
+          <span class="text-xs text-neutral-500">${n.date}</span>
+          <button onclick="deleteNote(${n.id})" class="text-neutral-600 hover:text-red-400 text-xs"><iconify-icon icon="lucide:x" width="14"></iconify-icon></button>
+        </div>
+      </div>
+      <h4 class="font-serif text-white mb-2">${n.title}</h4>
+      <p class="text-neutral-300 text-sm leading-relaxed">${n.content}</p>
+    </div>
+  `).join('');
+}
+
+function addNote() {
+  const title = document.getElementById('note-title').value.trim();
+  const content = document.getElementById('note-content').value.trim();
+  const type = document.getElementById('note-type').value;
+  if (!title || !content) { showToast('Please fill in both title and content ❤️'); return; }
+  const newNote = {
+    id: Date.now(),
+    title, content, type,
+    date: new Date().toISOString().split('T')[0]
+  };
+  notes.unshift(newNote);
+  localStorage.setItem('tsop_notes', JSON.stringify(notes));
+  document.getElementById('note-title').value = '';
+  document.getElementById('note-content').value = '';
+  renderNotes();
+  showToast('Note added! 💌');
+}
+
+function deleteNote(id) {
+  notes = notes.filter(n => n.id !== id);
+  localStorage.setItem('tsop_notes', JSON.stringify(notes));
+  renderNotes();
+  showToast('Note removed');
+}
+
+// ===== MOUSE GLOW =====
+function initMouseGlow() {
+  const glow = document.getElementById('mouse-glow');
+  document.addEventListener('mousemove', e => {
+    glow.style.left = e.clientX + 'px';
+    glow.style.top = e.clientY + 'px';
+  });
+}
+
+// ===== SCROLL ANIMATIONS =====
+function initScrollAnimations() {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) e.target.classList.add('visible');
+    });
+  }, {threshold: 0.1});
+  document.querySelectorAll('.section-fade').forEach(el => observer.observe(el));
+}
+
+// ===== TOAST =====
+function showToast(msg) {
+  const toast = document.getElementById('toast');
+  toast.textContent = msg;
+  toast.classList.add('show');
+  setTimeout(() => toast.classList.remove('show'), 2500);
+}
+
+// ===== NAVBAR SCROLL =====
+let lastScroll = 0;
+window.addEventListener('scroll', () => {
+  const navbar = document.getElementById('navbar');
+  const st = window.scrollY;
+  if (st > 100) {
+    navbar.style.background = 'rgba(5,5,5,0.95)';
+  } else {
+    navbar.style.background = 'rgba(5,5,5,0.8)';
+  }
+  lastScroll = st;
+});
+</script>
+
+</body>
+</html>
